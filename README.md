@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0907-sum-of-subarray-minimums) |
 | [1389-create-target-array-in-the-given-order](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1389-create-target-array-in-the-given-order) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1684-count-the-number-of-consistent-strings) |
+| [2104-sum-of-subarray-ranges](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2104-sum-of-subarray-ranges) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [3731-find-missing-elements](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3731-find-missing-elements) |
 | [3895-count-digit-appearances](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3895-count-digit-appearances) |
@@ -76,12 +77,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0042-trapping-rain-water) |
 | [0739-daily-temperatures](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0907-sum-of-subarray-minimums) |
+| [2104-sum-of-subarray-ranges](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0042-trapping-rain-water) |
 | [0739-daily-temperatures](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0907-sum-of-subarray-minimums) |
+| [2104-sum-of-subarray-ranges](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2104-sum-of-subarray-ranges) |
 ## Binary Search
 |  |
 | ------- |
