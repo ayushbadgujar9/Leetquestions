@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0713-subarray-product-less-than-k) |
 | [0739-daily-temperatures](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0739-daily-temperatures) |
 | [0907-sum-of-subarray-minimums](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0907-sum-of-subarray-minimums) |
+| [0994-rotting-oranges](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0994-rotting-oranges) |
 | [1389-create-target-array-in-the-given-order](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1389-create-target-array-in-the-given-order) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2104-sum-of-subarray-ranges](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2104-sum-of-subarray-ranges) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0994-rotting-oranges) |
 ## Union-Find
 |  |
 | ------- |
@@ -140,4 +142,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0200-number-of-islands) |
+| [0994-rotting-oranges](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0994-rotting-oranges) |
 <!---LeetCode Topics End-->
