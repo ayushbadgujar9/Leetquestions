@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0042-trapping-rain-water) |
+| [0200-number-of-islands](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0239-sliding-window-maximum) |
 | [0560-subarray-sum-equals-k](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0560-subarray-sum-equals-k) |
@@ -123,4 +124,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0239-sliding-window-maximum) |
+## Depth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0200-number-of-islands) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0200-number-of-islands) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0200-number-of-islands) |
+## Matrix
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
