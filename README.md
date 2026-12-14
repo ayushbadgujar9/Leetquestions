@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1773-count-items-matching-a-rule](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1773-count-items-matching-a-rule) |
 | [2942-find-words-containing-character](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2942-find-words-containing-character) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3760-maximum-substrings-with-distinct-start) |
+| [3794-reverse-string-prefix](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3794-reverse-string-prefix) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0042-trapping-rain-water) |
+| [3794-reverse-string-prefix](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3794-reverse-string-prefix) |
 ## Dynamic Programming
 |  |
 | ------- |
