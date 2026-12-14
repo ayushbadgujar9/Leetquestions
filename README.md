@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0042-trapping-rain-water) |
+| [0198-house-robber](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0239-sliding-window-maximum) |
@@ -90,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0042-trapping-rain-water) |
 | [0070-climbing-stairs](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0070-climbing-stairs) |
+| [0198-house-robber](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0198-house-robber) |
 | [0907-sum-of-subarray-minimums](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0907-sum-of-subarray-minimums) |
 ## Stack
 |  |
