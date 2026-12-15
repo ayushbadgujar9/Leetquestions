@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0062-unique-paths](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0070-climbing-stairs) |
 | [1688-count-of-matches-in-tournament](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1688-count-of-matches-in-tournament) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
@@ -95,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0042-trapping-rain-water) |
+| [0062-unique-paths](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0062-unique-paths) |
 | [0064-minimum-path-sum](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0198-house-robber) |
@@ -183,4 +185,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0322-coin-change) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->
