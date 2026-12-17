@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0198-house-robber](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0198-house-robber) |
 | [0322-coin-change](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0322-coin-change) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0907-sum-of-subarray-minimums) |
 | [0931-minimum-falling-path-sum](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0931-minimum-falling-path-sum) |
 ## Stack
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0239-sliding-window-maximum) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0787-cheapest-flights-within-k-stops) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -160,12 +162,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0200-number-of-islands) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0200-number-of-islands) |
 | [0322-coin-change](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0322-coin-change) |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [0994-rotting-oranges](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0994-rotting-oranges) |
 ## Union-Find
@@ -203,4 +207,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+## Graph Theory
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0787-cheapest-flights-within-k-stops) |
+## Shortest Path
+|  |
+| ------- |
+| [0787-cheapest-flights-within-k-stops](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0787-cheapest-flights-within-k-stops) |
 <!---LeetCode Topics End-->
