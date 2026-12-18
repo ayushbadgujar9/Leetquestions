@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2104-sum-of-subarray-ranges](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2104-sum-of-subarray-ranges) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2942-find-words-containing-character](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2942-find-words-containing-character) |
 | [3731-find-missing-elements](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3731-find-missing-elements) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3146-permutation-difference-between-two-strings](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3146-permutation-difference-between-two-strings) |
 | [3731-find-missing-elements](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3731-find-missing-elements) |
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1684-count-the-number-of-consistent-strings](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1684-count-the-number-of-consistent-strings) |
+| [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 ## Counting
 |  |
 | ------- |
