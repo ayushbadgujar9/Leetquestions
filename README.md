@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0070-climbing-stairs) |
 | [1688-count-of-matches-in-tournament](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1688-count-of-matches-in-tournament) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [2396-strictly-palindromic-number](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2396-strictly-palindromic-number) |
 | [2520-count-the-digits-that-divide-a-number](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2652-sum-multiples) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0042-trapping-rain-water) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2396-strictly-palindromic-number](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2396-strictly-palindromic-number) |
 | [3794-reverse-string-prefix](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3794-reverse-string-prefix) |
 ## Dynamic Programming
 |  |
@@ -236,4 +238,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Brainteaser
+|  |
+| ------- |
+| [2396-strictly-palindromic-number](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2396-strictly-palindromic-number) |
 <!---LeetCode Topics End-->
