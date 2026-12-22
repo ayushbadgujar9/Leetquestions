@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3099-harshad-number](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3099-harshad-number) |
 | [3280-convert-date-to-binary](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3280-convert-date-to-binary) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3751-total-waviness-of-numbers-in-range-i](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3895-count-digit-appearances](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3895-count-digit-appearances) |
 ## Number Theory
 |  |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0907-sum-of-subarray-minimums](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0907-sum-of-subarray-minimums) |
 | [0931-minimum-falling-path-sum](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0931-minimum-falling-path-sum) |
+| [3751-total-waviness-of-numbers-in-range-i](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 ## Stack
 |  |
 | ------- |
@@ -264,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [3751-total-waviness-of-numbers-in-range-i](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 ## Geometry
 |  |
 | ------- |
