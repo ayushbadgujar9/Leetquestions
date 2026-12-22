@@ -274,5 +274,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [1068-product-sales-analysis-i](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1068-product-sales-analysis-i) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1741-find-total-time-spent-by-each-employee) |
 <!---LeetCode Topics End-->
