@@ -271,4 +271,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
+## Database
+|  |
+| ------- |
+| [1741-find-total-time-spent-by-each-employee](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1741-find-total-time-spent-by-each-employee) |
 <!---LeetCode Topics End-->
