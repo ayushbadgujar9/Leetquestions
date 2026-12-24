@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0062-unique-paths](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0070-climbing-stairs) |
+| [1486-xor-operation-in-an-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1486-xor-operation-in-an-array) |
 | [1688-count-of-matches-in-tournament](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1688-count-of-matches-in-tournament) |
 | [1828-queries-on-number-of-points-inside-a-circle](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1828-queries-on-number-of-points-inside-a-circle) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1863-sum-of-all-subset-xor-totals) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [1486-xor-operation-in-an-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1486-xor-operation-in-an-array) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2433-find-the-original-array-of-prefix-xor) |
