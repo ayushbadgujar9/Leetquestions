@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2942-find-words-containing-character](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2942-find-words-containing-character) |
+| [2974-minimum-number-game](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2974-minimum-number-game) |
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3731-find-missing-elements](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3842-toggle-light-bulbs) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
+| [2974-minimum-number-game](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2974-minimum-number-game) |
 | [3731-find-missing-elements](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3842-toggle-light-bulbs) |
 ## Simulation
@@ -130,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1389-create-target-array-in-the-given-order](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1389-create-target-array-in-the-given-order) |
 | [1688-count-of-matches-in-tournament](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1688-count-of-matches-in-tournament) |
 | [2553-separate-the-digits-in-an-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2553-separate-the-digits-in-an-array) |
+| [2974-minimum-number-game](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2974-minimum-number-game) |
 | [3842-toggle-light-bulbs](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3894-traffic-signal-color) |
 ## Greedy
@@ -201,6 +204,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0239-sliding-window-maximum) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0787-cheapest-flights-within-k-stops) |
+| [2974-minimum-number-game](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2974-minimum-number-game) |
 ## Monotonic Queue
 |  |
 | ------- |
