@@ -312,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Database
 |  |
 | ------- |
+| [0627-swap-sex-of-employees](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0627-swap-sex-of-employees) |
 | [1068-product-sales-analysis-i](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1068-product-sales-analysis-i) |
 | [1683-invalid-tweets](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1683-invalid-tweets) |
 | [1693-daily-leads-and-partners](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1693-daily-leads-and-partners) |
