@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2433-find-the-original-array-of-prefix-xor](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
+| [2553-separate-the-digits-in-an-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2553-separate-the-digits-in-an-array) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2942-find-words-containing-character](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2942-find-words-containing-character) |
@@ -128,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1389-create-target-array-in-the-given-order](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1389-create-target-array-in-the-given-order) |
 | [1688-count-of-matches-in-tournament](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1688-count-of-matches-in-tournament) |
+| [2553-separate-the-digits-in-an-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2553-separate-the-digits-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3894-traffic-signal-color) |
 ## Greedy
