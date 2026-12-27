@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0931-minimum-falling-path-sum](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0931-minimum-falling-path-sum) |
 | [0994-rotting-oranges](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0994-rotting-oranges) |
 | [1389-create-target-array-in-the-given-order](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1389-create-target-array-in-the-given-order) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1528-shuffle-string](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1528-shuffle-string) |
 | [1534-count-good-triplets](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1534-count-good-triplets) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
 | [2974-minimum-number-game](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2974-minimum-number-game) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0239-sliding-window-maximum) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2974-minimum-number-game](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2974-minimum-number-game) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 ## Monotonic Queue
