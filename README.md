@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3731-find-missing-elements](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3842-toggle-light-bulbs) |
 | [3895-count-digit-appearances](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3895-count-digit-appearances) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3099-harshad-number](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3099-harshad-number) |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3280-convert-date-to-binary](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3280-convert-date-to-binary) |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3432-count-partitions-with-even-sum-difference) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3751-total-waviness-of-numbers-in-range-i) |
 | [3894-traffic-signal-color](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3894-traffic-signal-color) |
@@ -207,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0209-minimum-size-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0713-subarray-product-less-than-k) |
+| [3432-count-partitions-with-even-sum-difference](https://github.com/ayushbadgujar9/Leetquestions/tree/master/3432-count-partitions-with-even-sum-difference) |
 ## Queue
 |  |
 | ------- |
