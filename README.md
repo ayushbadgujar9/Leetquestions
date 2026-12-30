@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1863-sum-of-all-subset-xor-totals](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2104-sum-of-subarray-ranges) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2125-number-of-laser-beams-in-a-bank) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2325-decode-the-message](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2325-decode-the-message) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -108,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1816-truncate-sentence](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1816-truncate-sentence) |
 | [1844-replace-all-digits-with-characters](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2125-number-of-laser-beams-in-a-bank) |
 | [2325-decode-the-message](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2325-decode-the-message) |
@@ -134,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1221-split-a-string-in-balanced-strings](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1221-split-a-string-in-balanced-strings) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1684-count-the-number-of-consistent-strings) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Sorting
 |  |
 | ------- |
