@@ -211,6 +211,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0278-first-bad-version) |
 | [0713-subarray-product-less-than-k](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0713-subarray-product-less-than-k) |
 | [0875-koko-eating-bananas](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0875-koko-eating-bananas) |
 ## Sliding Window
@@ -343,4 +344,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1741-find-total-time-spent-by-each-employee](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1757-recyclable-and-low-fat-products) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
