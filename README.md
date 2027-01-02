@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0217-contains-duplicate) |
 | [0239-sliding-window-maximum](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0239-sliding-window-maximum) |
 | [0322-coin-change](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0322-coin-change) |
+| [0349-intersection-of-two-arrays](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0349-intersection-of-two-arrays) |
 | [0560-subarray-sum-equals-k](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0560-subarray-sum-equals-k) |
 | [0713-subarray-product-less-than-k](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0713-subarray-product-less-than-k) |
 | [0739-daily-temperatures](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0739-daily-temperatures) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0217-contains-duplicate](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0349-intersection-of-two-arrays) |
 | [0560-subarray-sum-equals-k](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0560-subarray-sum-equals-k) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -155,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0217-contains-duplicate) |
+| [0349-intersection-of-two-arrays](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0349-intersection-of-two-arrays) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2160-minimum-sum-of-four-digit-number-after-splitting-digits](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2160-minimum-sum-of-four-digit-number-after-splitting-digits) |
@@ -185,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0042-trapping-rain-water) |
+| [0349-intersection-of-two-arrays](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0349-intersection-of-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushbadgujar9/Leetquestions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2367-number-of-arithmetic-triplets](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2367-number-of-arithmetic-triplets) |
 | [2396-strictly-palindromic-number](https://github.com/ayushbadgujar9/Leetquestions/tree/master/2396-strictly-palindromic-number) |
@@ -224,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0209-minimum-size-subarray-sum) |
 | [0278-first-bad-version](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0278-first-bad-version) |
+| [0349-intersection-of-two-arrays](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0349-intersection-of-two-arrays) |
 | [0713-subarray-product-less-than-k](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0713-subarray-product-less-than-k) |
 | [0875-koko-eating-bananas](https://github.com/ayushbadgujar9/Leetquestions/tree/master/0875-koko-eating-bananas) |
 ## Sliding Window
