@@ -2,16 +2,13 @@ class Solution {
 public:
     int arithmeticTriplets(vector<int>& nums, int diff) {
         int ans = 0;
-        int n = nums.size();
-        for (int i = 0; i < n - 2; i++) {
-            for (int j = i + 1; j < n - 1; j++) {
-                if (nums[j] - nums[i] == diff) {
-                    for (int k = j + 1; k < n; k++) {
-                        if (nums[k] - nums[j] == diff)
-                            ans++;
-                    }
-                }
-            }
+       
+        unordered_set<int>st;
+        for(int num:nums){
+            st.insert(num);
+        }
+        for(int num:nums){
+            if(st.count(num+diff)&& st.count(num+2*diff)) ans++;
         }
         return ans;
     }
